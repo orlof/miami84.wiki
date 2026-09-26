@@ -18,7 +18,7 @@ The differences? Our NPCs use state-of-the-art 1980s artificial stupidity, our p
 
 Experience the thrill. Experience the grit. Experience the glorious limitations of 1984.
 
-Whether you’re chasing a diamond-studded future with Jennifer or just trying to keep your car from falling apart under Lucia’s watchful eye, one thing is certain: in Miami, the sun always shines, the music is always synth, and the crime is always legendary.
+Whether you’re chasing a diamond-studded future with Jennifer or just trying to keep your car from falling apart under Elena’s watchful eye, one thing is certain: in Miami, the sun always shines, the music is always synth, and the crime is always legendary.
 
 **MIAMI 84**
 
